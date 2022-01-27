@@ -1,0 +1,21 @@
+owner:
+  name: Shohag Faraji
+  codeforces_handle: cse
+  historical_handles:
+    - shohagfaraji
+
+archive:
+  start_date: 2022-01-01
+  end_date: 2025-12-31
+  timezone: Asia/Dhaka
+  accepted_verdict: OK
+  codeforces_directory: codeforces
+  manifest: data/submissions.json
+  request_delay_seconds: 2.1
+  page_size: 1000
+
+git:
+  author_name: Shohag Faraji
+  author_email: shohagfaraji2@gmail.com
+  branch: main
+  commit_message: "Solve CF {contest_id}{index} - {name}"

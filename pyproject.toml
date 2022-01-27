@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "competitive-programming-archive"
+version = "1.0.0"
+description = "Reproducible Codeforces solution archive with historical Git commits"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Shohag Faraji" }]
+dependencies = [
+  "beautifulsoup4==4.13.4",
+  "PyYAML==6.0.3",
+  "requests==2.32.5",
+  "tqdm==4.67.1",
+]
+
+[project.scripts]
+cp-archive = "cp_archive.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
